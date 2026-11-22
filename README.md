@@ -73,4 +73,4 @@ El prototipo guarda sus datos localmente en el equipo. La conexión con SQL Serv
 
 ## Evidencias de funcionamiento
 
-Agregaremos capturas del sistema en ejecución en `docs/evidencias/` después de probar sus funciones.
+Las capturas del sistema en funcionamiento están disponibles en [docs/evidencias](docs/evidencias/).
