@@ -1,0 +1,15 @@
+MAYORISTA SMART - Smart Solutions
+Usuarios: admin/admin123 | vendedor/vendedor123 | inventario/inventario123
+
+OPCION A (Visual Studio 2022, recomendado)
+1. Instalar Visual Studio 2022 con la carga de trabajo "Desarrollo de escritorio de .NET".
+2. Descomprimir el ZIP.
+3. Archivo > Abrir > Proyecto o solucion > elegir MayoristaSmart.csproj
+4. Esperar a que restaure el paquete NuGet (Microsoft.Web.WebView2).
+5. Presionar F5 (o el boton verde Iniciar).
+
+OPCION B (solo ver la pagina, sin C#)
+Abrir wwwroot/index.html con doble clic en cualquier navegador.
+
+Requisitos: Windows 10/11 y Microsoft Edge WebView2 Runtime (ya viene en Windows 11 y en Edge actualizado).
+Los datos se guardan en %LocalAppData%\MayoristaSmart.
