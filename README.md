@@ -44,3 +44,33 @@ La información de los integrantes y sus responsabilidades está en la carpeta [
 ## Estado del proyecto
 
 El repositorio contiene documentación del proyecto, planificación y materiales del equipo. Actualizaremos esta sección y los documentos relacionados conforme avancemos en el desarrollo y las pruebas.
+
+
+## Funcionalidades implementadas
+
+La versión actual del prototipo permite:
+
+- Iniciar sesión con perfiles de demostración para administración, ventas e inventario.
+- Registrar, editar y eliminar productos.
+- Registrar, editar y eliminar ventas, validando las existencias y actualizando el inventario.
+- Consultar indicadores de ventas, productos más vendidos y alertas de stock bajo.
+- Revisar estadísticas descriptivas y estimaciones de demanda mediante regresión lineal.
+- Consultar el conjunto de datos de ventas y descargarlo como archivo CSV.
+
+## Instrucciones de ejecución
+
+1. Usar Windows 10 u 11 e instalar Visual Studio 2022 con la carga de trabajo **Desarrollo de escritorio de .NET**.
+2. Abrir `MayoristaSmart/MayoristaSmart.csproj`.
+3. Esperar a que Visual Studio restaure el paquete NuGet de WebView2.
+4. Ejecutar el sistema con **F5**. Se requiere Microsoft Edge WebView2 Runtime.
+5. También se puede abrir `MayoristaSmart/wwwroot/index.html` directamente en un navegador para ver la interfaz del prototipo.
+
+Las cuentas de demostración están indicadas en [MayoristaSmart/LEEME.txt](MayoristaSmart/LEEME.txt). Son solo para pruebas.
+
+## Estado de la implementación
+
+El prototipo guarda sus datos localmente en el equipo. La conexión con SQL Server/LocalDB y la integración con Apache Superset siguen dentro de la planificación y aún no están conectadas en esta versión.
+
+## Evidencias de funcionamiento
+
+Agregaremos capturas del sistema en ejecución en `docs/evidencias/` después de probar sus funciones.
