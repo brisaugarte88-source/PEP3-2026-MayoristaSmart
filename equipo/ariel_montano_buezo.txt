@@ -1,4 +1,4 @@
 Nombre: Ariel
 Apellido: Montaño Buezo
 Grupo: MayoristaSmart
-Rol o responsabilidad principal:
+Rol o responsabilidad principal: Diseño y modificaciones en el VS 2022 
